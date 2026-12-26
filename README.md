@@ -6,6 +6,30 @@ SkillLoop is a learning community for people who want to pick up a skill by maki
 
 **Tác giả / Author:** [Hai Duong (@duongdvh)](https://github.com/duongdvh)
 
+## Bản giao diện tĩnh | Static interface demo
+
+`demo/index.html` là một trang HTML tĩnh, độc lập để xem thử giao diện SkillLoop trên máy tính hoặc điện thoại. Mở trực tiếp tệp này trong trình duyệt; không cần cài Node.js hay cấu hình dịch vụ. Trang có các khu vực tổng quan, lộ trình kỹ năng, cộng đồng và nhóm học; phần tìm kiếm, lọc, thêm mục tiêu/công việc, thích bài, tham gia nhóm và đổi ngôn ngữ đều chạy trong trình duyệt.
+
+Đây chỉ là **bản demo giao diện**, không phải phiên bản full-stack: không có đăng nhập thật, máy chủ, AI thật hay dữ liệu chia sẻ giữa người dùng. Một số thay đổi được giữ tạm trong `sessionStorage` của tab hiện tại và sẽ mất khi đóng tab.
+
+### Mở bản demo
+
+1. Tải hoặc clone repository về máy.
+2. Mở `demo/index.html` bằng trình duyệt.
+3. Dùng thanh điều hướng để chuyển giữa các khu vực; chọn `EN`/`VI` để đổi ngôn ngữ.
+
+## Static interface demo
+
+`demo/index.html` is a standalone HTML page for previewing the SkillLoop interface on desktop or mobile. Open the file in a browser; Node.js and service credentials are not required. It includes overview, learning paths, community, and study groups. Search, filters, sample goals/tasks, likes, joining groups, and the language switch work in the browser.
+
+This is **only a UI demo**, not the full-stack application: it has no real sign-in, server, live AI, or shared user data. Some changes live temporarily in the current tab's `sessionStorage` and are cleared when the tab closes.
+
+### Open the demo
+
+1. Download or clone this repository.
+2. Open `demo/index.html` in a browser.
+3. Use the navigation to switch sections; choose `EN`/`VI` to change language.
+
 ## Dành cho người dùng | User guide
 
 ### Bắt đầu nhanh
