@@ -12,6 +12,15 @@ Trang GitHub Pages là website giới thiệu tĩnh, không cần đăng nhập 
 
 The GitHub Pages site is a static project preview and needs no account or installation. The complete repository app uses Next.js and requires a server for API routes, authentication, AI, and the database. See the expandable setup guides below.
 
+
+![Ảnh chụp trang giới thiệu tĩnh SkillLoop trên GitHub Pages](docs/images/skillloop-preview.jpg)
+
+**Ảnh trên là trang giới thiệu tĩnh**, không phải giao diện ứng dụng đầy đủ hay bản AI Coach đang chạy. Trong mã nguồn Next.js, Coach trả kế hoạch mẫu khi chưa cấu hình khóa; AI thật cần cấu hình OpenAI, Supabase Auth và cơ sở dữ liệu theo hướng dẫn bên dưới. Không đưa khóa vào mã nguồn hoặc repo công khai.
+
+[Thử trang giới thiệu](https://duongdvh.github.io/SkillLoop/) · [Cài ứng dụng đầy đủ](#cài-đặt-ứng-dụng-đầy-đủ-trên-máy-tính)
+
+*The screenshot is the static project preview, not the full application. Live AI Coach requires configured OpenAI and Supabase services.*
+
 <details>
 <summary>🇻🇳 Tiếng Việt · Giới thiệu và hướng dẫn cài đặt</summary>
 
