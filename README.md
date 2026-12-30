@@ -1,4 +1,22 @@
+<p align="right"><a href="./README.md"><img src="https://img.shields.io/badge/VN-Ti%E1%BA%BFng%20Vi%E1%BB%87t-138c78?style=for-the-badge" alt="Tiếng Việt"></a> <a href="./README.en.md"><img src="https://img.shields.io/badge/EN-English-355d91?style=for-the-badge" alt="English"></a></p>
+
 # SkillLoop
+<p align="center"><strong>Nền tảng học kỹ năng với lộ trình, dự án và cộng đồng.</strong></p>
+
+<p align="center">[Mở ứng dụng / Bản phát hành](https://duongdvh.github.io/SkillLoop/) · [GitHub](https://github.com/duongdvh/SkillLoop)</p>
+
+<p align="center"><img src="docs/images/skillloop-preview.jpg" alt="SkillLoop" width="880"></p>
+
+<p align="center"><sub>Ảnh dự án có sẵn trong repository.</sub></p>
+
+| Điểm nổi bật | Nội dung |
+|---|---|
+| 01 | Lộ trình cá nhân |
+| 02 | AI Coach |
+| 03 | Next.js / Supabase |
+
+---
+
 
 **Học cùng nhau. Làm nên điều thật. | Learn together. Make something real.**
 
