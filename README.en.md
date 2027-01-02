@@ -16,21 +16,6 @@ Existing preview; Pages is only a sample.
 
 [Open demo / view releases](https://duongdvh.github.io/SkillLoop/)
 
-## Table of contents
-
-- [Introduction](#introduction)
-- [Features](#features)
-- [Technology](#technology)
-- [System requirements and installation](#system-requirements-and-installation)
-- [Usage](#usage)
-- [Configuration](#configuration)
-- [Directory structure](#directory-structure)
-- [Testing](#testing)
-- [Roadmap](#roadmap)
-- [Contributing](#contributing)
-- [FAQ](#faq)
-- [License and contact](#license-and-contact)
-
 ## Introduction
 
 For learners who want to break goals into practical tasks and track progress.
